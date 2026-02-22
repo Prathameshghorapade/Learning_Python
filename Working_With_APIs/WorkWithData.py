@@ -78,5 +78,20 @@ plt.savefig('weather_chart.png')
 plt.show()
 
 
+# Save to CSV
+
+import os
+
+#Create Data Folder If not present 
+
+if not os.path.exists("data"):
+    os.makedirs("data")
+
+
+#save to CSV
+
+dataframe.to_csv('data/paris_Temperature_Img.csv',index=False)
+print("Data Saved to data/paris_Temperature_Img")
+
 
 
